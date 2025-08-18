@@ -1,0 +1,173 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/i8taDLjpF8cCbp53N8kOFt1LSkW.jpg",
+      "genre_ids": [
+        10765,
+        18,
+        10759
+      ],
+      "id": 90802,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "The Sandman",
+      "overview": "After years of imprisonment, Morpheus — the King of Dreams — embarks on a journey across worlds to find what was stolen from him and restore his power.",
+      "popularity": 39.3736,
+      "poster_path": "/vfJ1nBnqiiRWZWv3ZvtFWO5zccg.jpg",
+      "first_air_date": "2022-08-05",
+      "name": "The Sandman",
+      "vote_average": 7.9,
+      "vote_count": 2331
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        16
+      ],
+      "id": 122892,
+      "origin_country": [],
+      "original_language": "de",
+      "original_name": "Der Sandmann für Erwachsene",
+      "overview": "",
+      "popularity": 0.1381,
+      "poster_path": "/hvrHonPtmz06rJAExVYMZkDJjPa.jpg",
+      "first_air_date": "2019-09-26",
+      "name": "Der Sandmann für Erwachsene",
+      "vote_average": 0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        10751,
+        10762
+      ],
+      "id": 12589,
+      "origin_country": [
+        "DE",
+        "XG"
+      ],
+      "original_language": "de",
+      "original_name": "Unser Sandmännchen",
+      "overview": "The Sandman's everyday life, travels and fantastic adventures. The character often showcased socialist technological achievements, such as the use of awe-inspiring vehicles like futuristic cars and flying devices. Together with his friends, Pittiplatsch, Schnatterinchen, the dog Moppi, Herr Fuchs and Frau Elster. Premiered in DFF on November 22, 1959.",
+      "popularity": 2.0861,
+      "poster_path": "/fnB5cIb67ufZE5mPxzg8tQHbEoR.jpg",
+      "first_air_date": "",
+      "name": "Unser Sandmännchen",
+      "vote_average": 7.2,
+      "vote_count": 4
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        16
+      ],
+      "id": 40159,
+      "origin_country": [
+        "CA"
+      ],
+      "original_language": "en",
+      "original_name": "Nilus the Sandman",
+      "overview": "Nilus the Sandman was a Canadian part-animated and part-live action television series that originally aired on 1996 on the Family Channel. The series was produced by Western International Communications.\n\nThe show features a sandman, Nilus, who helps children and teenagers through their dreams while they are asleep, with the dream stories being animated. The parts at the beginning and the end of the series are shot in live action in Vancouver, British Columbia. 26 episode",
+      "popularity": 0.5201,
+      "poster_path": null,
+      "first_air_date": "",
+      "name": "Nilus the Sandman",
+      "vote_average": 0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        10762,
+        16
+      ],
+      "id": 250291,
+      "origin_country": [
+        "DE"
+      ],
+      "original_language": "de",
+      "original_name": "Die Sandmanzen",
+      "overview": "",
+      "popularity": 0.0796,
+      "poster_path": null,
+      "first_air_date": "2006-11-24",
+      "name": "Die Sandmanzen",
+      "vote_average": 0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        10762,
+        10751
+      ],
+      "id": 155402,
+      "origin_country": [
+        "DE"
+      ],
+      "original_language": "de",
+      "original_name": "Frau Puppendoktor Pille",
+      "overview": "",
+      "popularity": 0.1387,
+      "poster_path": "/grBU9lJrNyO4qLBFHeN21YtuVII.jpg",
+      "first_air_date": "1959-01-01",
+      "name": "Frau Puppendoktor Pille",
+      "vote_average": 0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/gTSGdV1skUwBXBIOJNDy3mrW91X.jpg",
+      "genre_ids": [
+        80,
+        18
+      ],
+      "id": 34235,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "original_name": "Thorne",
+      "overview": "Thorne is a television drama series which debuted on Sky1 in the UK on 10 October 2010. It stars David Morrissey who plays the title role of Detective Inspector Tom Thorne created by crime writer Mark Billingham. The supporting cast includes Aidan Gillen, Eddie Marsan and Natascha McElhone.",
+      "popularity": 0.9401,
+      "poster_path": "/uwgWAPNtOg8GmtQUnKMEjdLKnyu.jpg",
+      "first_air_date": "2010-10-10",
+      "name": "Thorne",
+      "vote_average": 6.35,
+      "vote_count": 20
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/tPomh2zig1HPYBgkm1OehUKNNT9.jpg",
+      "genre_ids": [
+        10751,
+        10762
+      ],
+      "id": 155414,
+      "origin_country": [
+        "DE"
+      ],
+      "original_language": "de",
+      "original_name": "Unsere Heimat DDR",
+      "overview": "",
+      "popularity": 0.1071,
+      "poster_path": null,
+      "first_air_date": "1959-06-11",
+      "name": "Unsere Heimat DDR",
+      "vote_average": 0,
+      "vote_count": 0
+    }
+  ],
+  "total_pages": 1,
+  "total_results": 8
+}
