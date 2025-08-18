@@ -4,7 +4,72 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="853cc939-eab6-40da-956e-567c3d0082eb" name="Changes" comment="" />
+    <list default="true" id="853cc939-eab6-40da-956e-567c3d0082eb" name="Changes" comment="atualização">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/dags-folder/ingestion-data.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/dags-folder/ingestion-data.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/dags-folder/pipeline-transform.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/dags-folder/pipeline-transform.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_asset_alias.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_asset_alias.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_asset_alias_with_no_taskflow.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_asset_alias_with_no_taskflow.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_asset_decorator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_asset_decorator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_asset_with_watchers.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_asset_with_watchers.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_assets.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_assets.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_branch_labels.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_branch_labels.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_branch_python_dop_operator_3.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_branch_python_dop_operator_3.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_complex.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_complex.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_custom_weight.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_custom_weight.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_dag_decorator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_dag_decorator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_display_name.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_display_name.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_dynamic_task_mapping.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_dynamic_task_mapping.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_dynamic_task_mapping_with_no_taskflow_operators.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_dynamic_task_mapping_with_no_taskflow_operators.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_inlet_event_extra.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_inlet_event_extra.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_kubernetes_executor.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_kubernetes_executor.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_latest_only_with_trigger.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_latest_only_with_trigger.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_local_kubernetes_executor.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_local_kubernetes_executor.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_nested_branch_dag.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_nested_branch_dag.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_outlet_event_extra.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_outlet_event_extra.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_params_trigger_ui.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_params_trigger_ui.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_params_ui_tutorial.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_params_ui_tutorial.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_passing_params_via_test_command.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_passing_params_via_test_command.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_setup_teardown.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_setup_teardown.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_setup_teardown_taskflow.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_setup_teardown_taskflow.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_simplest_dag.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_simplest_dag.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_skip_dag.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_skip_dag.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_task_group.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_task_group.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_task_group_decorator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_task_group_decorator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_time_delta_sensor_async.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_time_delta_sensor_async.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_trigger_target_dag.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_trigger_target_dag.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_workday_timetable.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_workday_timetable.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_xcom.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_xcom.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_xcomargs.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/example_xcomargs.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/plugins/decreasing_priority_weight_strategy.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/plugins/decreasing_priority_weight_strategy.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/plugins/event_listener.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/plugins/event_listener.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/plugins/listener_plugin.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/plugins/listener_plugin.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/plugins/workday.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/plugins/workday.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_bash_decorator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_bash_decorator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_bash_operator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_bash_operator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_branch_datetime_operator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_branch_datetime_operator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_branch_day_of_week_operator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_branch_day_of_week_operator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_branch_operator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_branch_operator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_branch_operator_decorator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_branch_operator_decorator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_external_task_child_deferrable.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_external_task_child_deferrable.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_external_task_marker_dag.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_external_task_marker_dag.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_external_task_parent_deferrable.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_external_task_parent_deferrable.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_latest_only.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_latest_only.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_python_decorator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_python_decorator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_python_operator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_python_operator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_sensor_decorator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_sensor_decorator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_sensors.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_sensors.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_short_circuit_decorator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_short_circuit_decorator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_short_circuit_operator.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_short_circuit_operator.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_trigger_controller_dag.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/standard/example_trigger_controller_dag.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/tutorial.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/tutorial.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/tutorial_dag.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/tutorial_dag.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/tutorial_objectstorage.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/tutorial_objectstorage.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/tutorial_taskflow_api.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/tutorial_taskflow_api.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/tutorial_taskflow_api_virtualenv.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/tutorial_taskflow_api_virtualenv.py.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/tutorial_taskflow_templates.py.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/dag_processor/2025-08-18/example_dags/tutorial_taskflow_templates.py.log" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -41,20 +106,21 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.netflix_trend.executor&quot;: &quot;Run&quot;,
-    &quot;Python.tmdb (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.tratamento-spark.executor&quot;: &quot;Run&quot;,
-    &quot;Python.x_getdata.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/compu/PycharmProjects/PipelineRastreioNetflix/config&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.netflix_trend.executor": "Run",
+    "Python.tmdb (1).executor": "Run",
+    "Python.tratamento-spark.executor": "Run",
+    "Python.x_getdata.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/compu/PycharmProjects/PipelineRastreioNetflix/config",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\compu\PycharmProjects\PipelineRastreioNetflix\config" />
@@ -179,6 +245,19 @@
       <option name="presentableId" value="Default" />
       <updated>1754690744542</updated>
     </task>
+    <task id="LOCAL-00001" summary="atualização">
+      <option name="closed" value="true" />
+      <created>1755527451019</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1755527451019</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="atualização" />
+    <option name="LAST_COMMIT_MESSAGE" value="atualização" />
   </component>
 </project>
