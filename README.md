@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📊 Pipeline de Rastreamento Netflix
 
 Este projeto implementa uma **Pipeline ETL** para rastrear informações de séries populares da Netflix, utilizando dados extraídos via **API** e **web scraping**. O pipeline trata, transforma e armazena os dados em um **Data Warehouse** modelado em **Star Schema**.
@@ -118,3 +119,6 @@ SELECT * FROM fact_series;
 ---
 
 👨‍💻 **Autor:** Matheus - Cientista de Dados & Programador
+=======
+# PipelineRastreioNetflix
+>>>>>>> c70b41610c8285645fe7183f6f92afdc901166f4
